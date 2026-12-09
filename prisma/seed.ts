@@ -13,19 +13,25 @@ const tickets = [
         "title": "The program is crashing",
         "content": "From DB: The program is crashing when I try to open it. I've tried restarting the program and my computer, but it's still crashing.",
         "priority": "HIGH" as const,
-        "status": "OPEN" as const
+        "status": "OPEN" as const,
+        "deadline": new Date().toISOString().split("T")[0],
+        "bounty": 499
     },
     {
         "title": "Saved work sometimes gets deleted",
         "content": "From DB: I lost my saved work. I was working on it for hours and then the program crashed.",
         "priority": "MEDIUM" as const,
-        "status": "IN_PROGRESS" as const
+        "status": "IN_PROGRESS" as const,
+        "deadline": new Date().toISOString().split("T")[0],
+        "bounty": 499
     },
     {
         "title": "Misaligned text",
         "content": "From DB: The text is misaligned in the program. I've tried everything to fix it, but it's still misaligned.",
         "priority": "LOW" as const,
-        "status": "CLOSED" as const
+        "status": "CLOSED" as const,
+        "deadline": new Date().toISOString().split("T")[0],
+        "bounty": 499
     }
 ];
 

@@ -19,14 +19,15 @@ datasource db {
 // "status": "Open"
 
 model Ticket {
-  id        String   @id @default(cuid())
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
-
-  title    String
-  content  String
-  priority Priority     @default(MEDIUM)
-  status   TicketStatus @default(OPEN)
+  id        String       @id @default(cuid())
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+  title     String
+  content   String
+  priority  Priority     @default(MEDIUM)
+  status    TicketStatus @default(OPEN)
+  deadline  String
+  bounty    Int
 }
 
 enum Priority {
